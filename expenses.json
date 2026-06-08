@@ -1,0 +1,67 @@
+[
+   {
+      "date": "2025-05-08",
+      "category": "rent",
+      "amount": 4000
+   },
+   {
+      "date": "2025-10-08",
+      "category": "Travell",
+      "amount": 1000
+   },
+   {
+      "date": "2026-05-08",
+      "category": "grocery",
+      "amount": 2000
+   },
+   {
+      "date": "2026-06-10",
+      "category": "food",
+      "amount": 800
+   },
+   {
+      "date": "2026-06-13",
+      "category": "electronics",
+      "amount": 1000
+   },
+   {
+      "date": "2026-10-05",
+      "category": "kitchen",
+      "amount": "500"
+   },
+   {
+      "date": "2025-08-10",
+      "category": "service",
+      "amount": "2000"
+   },
+   {
+      "date": "2026-09-10",
+      "category": "function",
+      "amount": 10000
+   },
+   {
+      "date": "2025-06-16",
+      "category": "food",
+      "amount": 500
+   },
+   {
+      "date": "2026-09-20",
+      "category": "mobile bill",
+      "amount": 800
+   },
+   {
+      "date": "2026-11-13",
+      "category": "book",
+      "amount": 500
+   },
+   {
+      "date": "2025-12-15",
+      "category": "gold",
+      "amount": 10000
+   },
+   {
+      "date": "2026-11-20",
+      "category": "drinking",
+      "amount": 100
+   }
+]
